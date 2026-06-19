@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Sophisticated background accent or geometric grid inside the foreground to match cyberpunk/security theme -->
+    <path
+        android:pathData="M54,18 L84,28 L84,55 C84,73.5 71.2,88 54,93 C36.8,88 24,73.5 24,55 L24,28 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#10B981"
+        android:fillColor="#2210B981" />
+
+    <!-- Center secure lock keyhole outline -->
+    <path
+        android:pathData="M44,45 L44,41 C44,35.5 48.5,31 54,31 C59.5,31 64,35.5 64,41 L64,45 M38,45 H70 V67 C70,72 65,77 54,77 C43,77 38,72 38,67 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+        
+    <!-- Keyhole core -->
+    <path
+        android:pathData="M54,52 A3,3 0 1,1 50.1,55 M54,55 L54,64"
+        android:strokeWidth="3"
+        android:strokeColor="#10B981"
+        android:strokeLineCap="round" />
+</vector>
